@@ -1,0 +1,106 @@
+[
+    {
+        "id":1,
+        "name":"Veg Biryani",
+        "category":"Main",
+        "price":200,
+        "description":"Fresh Veggies with Melted Cheese ",
+        "image":"/assets/images/Spicy dum biryani.jpg"
+     },
+      {
+        "id":2,
+        "name":"Bagara Baingan",
+        "category":"Main",
+        "price":110,
+        "description":"Fresh,Tasty and Perfectly Stacked ",
+        "image":"/assets/images/Bagara Baingan Recipe by Niru Gupta.jpg"
+     },
+     {
+        "id":3,
+        "name":"Khatti Dal",
+        "category":"Desserts",
+        "price":200,
+        "description":"Sweet,Cold and Pure Happiness",
+        "image":"/assets/images/Moong Dal Tadka is a nutritious, flavourful Indian lentil dish with a fragrant spice tempering, perfect for everyday meals_.jpg"
+     },
+     {
+        "id":4,
+        "name":"Plain Rice ",
+        "category":"Main",
+        "price":150,
+        "description":"Spicy,Steamy and Delicious ",
+        "image":"/assets/images/Coconut Rice.jpg"
+     },
+     {
+        "id":5,
+        "name":"Chicken Dum Biryani",
+        "category":"Main",
+        "price":120,
+        "description":"Cheesy,Spicy Pure Delight ",
+        "image":"/assets/images/Hyderabadi Chicken Biryani on Dum.jpg"
+     },
+     {
+        "id":6,
+        "name":"Mutton Dum Biryani",
+        "category":"Starter",
+        "price":80,
+        "description":"Fresh,Fruity and Fun",
+        "image":"/assets/images/Mutton Biryani.jpg"
+     },
+     {
+        "id":7,
+        "name":"Chicken Curry",
+        "category":"Main",
+        "price":160,
+        "description":"Cheesy and Delicious",
+        "image":"/assets/images/chicken karry.jpg"
+     },
+     {
+        "id":8,
+        "name":"Mutton Curry",
+        "category":"Starter",
+        "price":70,
+        "description":"Hot and Crunchy",
+        "image":"/assets/images/fries.jpg"
+     },
+     {
+        "id":9,
+        "name":"Chicken Kormd",
+        "category":"Starter",
+        "price":140,
+        "description":"Crispy Garlic Goodness",
+        "image":"/assets/images/garlic-bread.jpg"
+     },
+     {
+        "id":10,
+        "name":"Rumali Roti",
+        "category":"Starter",
+        "price":110,
+        "description":"Hot,Strong Perfectly Sip",
+        "image":"/assets/images/coffee.jpg"
+     },
+     {
+        "id":11,
+        "name":"Double ka Meetha",
+        "category":"Main",
+        "price":160,
+        "description":"Bite into Happiness",
+        "image":"/assets/images/burger.jpg"
+     },
+     {
+        "id":12,
+        "name":"Irani Chai",
+        "category":"Desserts",
+        "price":210,
+        "description":"Rich,Chocolaty Bliss",
+        "image":"/assets/imags/browni.jpg"
+     },
+     {
+        "id":13,
+        "name":"Qubani ka Meetha",
+        "category":"Starter",
+        "price":170,
+        "description":"Crispy Outside,Soft Inside",
+        "image":"/assets/images/cutlets.jpg"
+     }
+     ]

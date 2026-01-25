@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HOTEL POTBHAR</title>
-    <!--CSS link added-->
-        <link rel="stylesheet" href="css/style.css">
+    <title>Hotel Potbhar</title>
 
-        <!-- Font Awesome Icons -->
+    <!-- css link added -->
+     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-   <!--NAVABAR-->
+    <!-- ================= NAVBAR ================= -->
     <nav class="navbar">
         <div class="container nav-container">
 
@@ -48,9 +49,9 @@
 
             <div class="hero-content container">
                 <span class="hero-badge">Est. 2026</span>
-                <h1 class="hero-title">HOTEL, <br>POTBHAR</h1>
+                <h1 class="hero-title">Hotel<br>Potbhar</h1>
                 <p class="hero-subtitle">
-                    Experience culinary excellence crafted with passion in the heart of Mumbai.
+                   Top Hyderabadi Hotel Potbhar for mixed (Veg/Non-Veg) and specialized cuisine include Kritunga-The Palegar Cuisine, Palamuru Grill, Naughty Kodi, and Soul Of South .
                 </p>
 
                 <!-- Hero buttons -->
@@ -60,14 +61,15 @@
                 </div>
             </div>
         </section>
-        <!--=========================ABOUT SECTION==============================-->
-        <section id="ABOUT"class="section about">
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section id="about" class="section about reveal">
             <div class="container">
                 <div class="about-grid">
-                
-               <!-- About image -->
+
+                    <!-- About image -->
                     <div class="about-image-wrapper">
-                        <img src="hotel.jpg"
+                        <img src="hotelpotbhar.jpg"
                              alt="Exquisite Dish"
                              class="main-img">
 
@@ -77,15 +79,16 @@
                             <span class="txt">Years of<br>Excellence</span>
                         </div>
                     </div>
-                                  <!-- About text -->
+
+                    <!-- About text -->
                     <div class="about-text">
                         <span class="sub-heading">Fine Dining Experience</span>
                         <h2 class="section-title">Our Culinary Journey</h2>
                         <p>
-                            Delicious Bites is dedicated to serving fresh, hygienic, and flavorful dishes made from quality ingredients.
+                           Hyderabadi cuisine is often spoken of as a hybrid cuisine, which combines earlier Deccani food practices
                         </p>
                         <p>
-                            Located in the heart of Mumbai, we pride ourselves on exceptional service and a warm atmosphere.
+                            Located in the heart of Hyderabadi, many of which evolved under the Bahmani and Qutb Shahi dynasties, with Mughali cuisines brought to the region around the seventeenth century..
                         </p>
                         <a href="#menu" class="btn-text">
                             Discover our specialties <i class="fas fa-arrow-right"></i>
@@ -95,8 +98,8 @@
                 </div>
             </div>
         </section>
-</main>
-<!-- ================= MENU SECTION ================= -->
+
+        <!-- ================= MENU SECTION ================= -->
         <section id="menu" class="section-light">
             <div class="container">
 
@@ -129,5 +132,129 @@
 
             </div>
         </section>
-    </body>
+</main>
+
+<script type="module" src="js/script.js"></script>
+<!-- ================= FOOTER ================= -->
+    <footer class="footer reveal">
+        <div class="container footer-grid">
+
+            <!-- Brand info -->
+            <div class="footer-brand">
+                <h2 class="logo">DB<span>.</span></h2>
+                <p>Crafting moments through flavor since 2026.</p>
+
+                <!-- Social icons -->
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer links -->
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#about">About Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Reservations</a>
+            </div>
+
+            <!-- Contact info -->
+            <div class="footer-contact" id="contact">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Nariman Point, Mumbai, India</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> hello@deliciousbites.com</p>
+            </div>
+
+        </div>
+
+        <!-- Footer bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Delicious Bites. Designed with Excellence.</p>
+            </div>
+        </div>
+    </footer>
+   <!-- ================= BOOK TABLE MODAL ================= -->
+        <section>
+            <div class="modal" id="bookTableModal">
+                <div class="modal-content">
+
+                    <!-- Close modal -->
+                    <button class="modal-close" id="closeBookTable">&times;</button>
+
+                    <h2>Book a Table</h2>
+
+                    <!-- Booking form -->
+                    <form class="booking-form">
+                        <input type="text" placeholder="Full Name" required />
+                        <input type="tel" placeholder="Phone Number" required />
+                        <input type="date" required />
+                        <input type="time" required />
+
+                        <select required>
+                            <option value="">Guests</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>4</option>
+                            <option>6+</option>
+                        </select>
+
+                        <button type="submit" class="btn primary">Confirm Booking</button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ORDER MODAL ================= -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content order-modal">
+
+            <!-- Close modal -->
+            <button class="modal-close" id="closeOrder">&times;</button>
+
+            <!-- Selected item details -->
+            <h2 class="order-title" id="orderItemName"></h2>
+            <p class="order-price" id="orderItemPrice"></p>
+
+            <!-- Quantity controls -->
+            <div class="quantity-control">
+                <button class="qty-btn" id="decreaseQty">−</button>
+                <input type="number" id="orderQty" value="1" min="1" />
+                <button class="qty-btn" id="increaseQty">+</button>
+            </div>
+
+            <!-- Add to cart -->
+            <button class="btn primary full-width">Add to Cart</button>
+        </div>
+    </div>
+<!-- ==================== DESIGNER INTRO MODAL ==================== -->
+<div class="modal" id="designerModal">
+  <div class="modal-content designer-modal">
+
+    <!-- Close button -->
+    <button class="modal-close" id="closeDesignerModal">&times;</button>
+
+        <!--Designer image-->
+        <img    
+            src="assets/images/k00.JPG"
+            alt="Website Designer"
+            class="Designer img"
+            />
+            <!--Designer message-->
+            <h2 class="Designer-title">Hello👋🏻</h2>
+    <p class="Designer-title">
+        I,<strong>Sumit Ganeshacharya</strong>,prodly designed and 
+        developed this Website
+        with passion,creativity,and clean code.
+    </p>
+
+      </div>
+    </div>
+
+</body>
 </html>
